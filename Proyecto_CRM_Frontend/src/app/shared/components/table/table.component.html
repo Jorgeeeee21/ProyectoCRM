@@ -1,0 +1,53 @@
+<div class="table-wrapper">
+  @if (loading) {
+    <div class="table-state">
+      <span class="spinner"></span>
+      <p>Cargando registros...</p>
+    </div>
+  } @else if (!loading && data.length === 0) {
+    <div class="table-state">
+      <p>{{ emptyMessage }}</p>
+    </div>
+  } @else {
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            @for (column of columns; track column.key) {
+              <th [style.text-align]="column.align ?? 'left'"
+                  [style.width]="column.width ?? 'auto'"
+                  [ngClass]="column.class">
+                {{ column.label }}
+              </th>
+            }
+            @if (showActions) {
+              <th class="actions-col">Acciones</th>
+            }
+          </tr>
+        </thead>
+        <tbody>
+          @for (row of data; track trackByRow) {
+            <tr>
+              @for (column of columns; track column.key) {
+                <td [style.text-align]="column.align ?? 'left'"
+                    [ngClass]="column.class">
+                  {{ getCellValue(column, row) }}
+                </td>
+              }
+              @if (showActions) {
+                <td class="actions-col">
+                  <button type="button" class="btn btn-link" (click)="onEdit(row)">
+                    Editar
+                  </button>
+                  <button type="button" class="btn btn-link danger" (click)="onDelete(row)">
+                    Eliminar
+                  </button>
+                </td>
+              }
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  }
+</div>

@@ -1,0 +1,92 @@
+.table-wrapper {
+  width: 100%;
+  background: rgba(15, 23, 42, 0.92);
+  border-radius: var(--radius);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 1.5rem;
+  box-shadow: 0 25px 60px rgba(2, 6, 23, 0.55);
+  color: var(--text);
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+thead {
+  background: rgba(226, 232, 240, 0.04);
+}
+
+th {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: rgba(226, 232, 240, 0.8);
+  padding: 0.8rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+td {
+  padding: 1rem 0.8rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  color: var(--text);
+}
+
+tbody tr:hover {
+  background-color: rgba(99, 102, 241, 0.08);
+}
+
+.actions-col {
+  white-space: nowrap;
+  text-align: right;
+}
+
+.btn {
+  border: none;
+  background: transparent;
+  font-weight: 600;
+  color: #38bdf8;
+  cursor: pointer;
+  margin: 0 0.25rem;
+  padding: 0.25rem 0.5rem;
+  transition: color 0.2s ease;
+
+  &.danger {
+    color: #fb7185;
+  }
+
+  &:hover {
+    color: white;
+  }
+}
+
+.table-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  color: var(--muted);
+  min-height: 160px;
+}
+
+.spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid rgba(99, 102, 241, 0.3);
+  border-top-color: #8b5cf6;
+  border-radius: 9999px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

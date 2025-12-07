@@ -1,0 +1,19 @@
+# Ignorar todo excepto la carpeta del Frontend
+
+# Ignorar carpetas y archivos en la raíz
+Documento_Proyecto_CRM_Nebrija.txt
+Proyecto_CRM_Backend/
+ng
+package-lock.json
+.idea/
+node_modules/
+*.log
+
+# Incluir la carpeta del Frontend completa
+!Proyecto_CRM_Frontend/
+
+# Pero excluir dentro del Frontend:
+Proyecto_CRM_Frontend/.angular/
+Proyecto_CRM_Frontend/node_modules/
+Proyecto_CRM_Frontend/dist/
+Proyecto_CRM_Frontend/package-lock.json
