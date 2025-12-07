@@ -1,9 +1,10 @@
 # Instrucciones para subir el Frontend a GitHub
 
 ## ✅ Estado actual
-- ✅ Repositorio Git inicializado
-- ✅ Todos los archivos del Frontend agregados
-- ✅ Commit inicial realizado
+- ✅ Repositorio Git inicializado en la carpeta padre
+- ✅ Todos los archivos del Frontend dentro de la carpeta `Proyecto_CRM_Frontend/` agregados
+- ✅ Commit inicial realizado con estructura de carpeta completa
+- ✅ Solo se subirá la carpeta del Frontend (no el Backend ni otros archivos)
 
 ## 📋 Pasos para subir a GitHub
 
@@ -25,7 +26,7 @@
 Después de crear el repositorio en GitHub, copia la URL que aparece. Luego ejecuta estos comandos en la terminal:
 
 ```powershell
-cd C:\Users\jorge\proyectoCRM\Proyecto_CRM_Frontend
+cd C:\Users\jorge\proyectoCRM
 
 # Reemplaza TU_USUARIO y NOMBRE_REPO con tus datos
 git remote add origin https://github.com/TU_USUARIO/NOMBRE_REPO.git
@@ -59,7 +60,7 @@ Ve a tu repositorio en GitHub y verifica que todos los archivos están presentes
 Una vez que tengas la URL de tu repositorio en GitHub, ejecuta:
 
 ```powershell
-cd C:\Users\jorge\proyectoCRM\Proyecto_CRM_Frontend
+cd C:\Users\jorge\proyectoCRM
 git remote add origin [TU_URL_AQUI]
 git branch -M main
 git push -u origin main
@@ -69,9 +70,10 @@ git push -u origin main
 
 ## 📝 Notas importantes
 
-- ✅ Solo se subirá el contenido del directorio `Proyecto_CRM_Frontend`
-- ✅ El Backend y otros archivos NO se incluirán (están fuera de este repositorio)
-- ✅ Los archivos en `node_modules/` están excluidos por `.gitignore`
+- ✅ El repositorio está configurado para subir SOLO la carpeta `Proyecto_CRM_Frontend/` completa
+- ✅ Cuando veas el repositorio en GitHub, verás la estructura con la carpeta `Proyecto_CRM_Frontend/` conteniendo todos los archivos del Frontend
+- ✅ El Backend (`Proyecto_CRM_Backend/`) y otros archivos NO se incluirán (están excluidos por `.gitignore`)
+- ✅ Los archivos en `node_modules/` y `.angular/cache/` están excluidos automáticamente
 - ✅ Si necesitas ayuda con la autenticación, consulta: https://docs.github.com/en/authentication
 
 ---
